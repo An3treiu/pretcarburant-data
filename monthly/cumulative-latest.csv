@@ -1365,3 +1365,8 @@ date,fuel_type,price_min,price_avg,price_max,station_count
 2026-12-25,gpl,4.74,4.92,5.11,329
 2026-12-25,motorina_premium,10.51,11.16,11.32,1306
 2026-12-25,motorina_standard,10.11,10.17,10.29,1363
+2026-12-26,benzina_premium,9.52,9.60,9.64,1219
+2026-12-26,benzina_standard,8.76,8.95,8.99,1362
+2026-12-26,gpl,4.74,4.92,5.11,329
+2026-12-26,motorina_premium,10.51,11.16,11.32,1306
+2026-12-26,motorina_standard,10.11,10.17,10.29,1362
